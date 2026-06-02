@@ -1,0 +1,20 @@
+{
+  "name": "think-turndown-workers-repro",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "vite build",
+    "show-bug": "grep -RnE 'require\\(\"@mixmark-io/domino\"\\)|createHTMLParser' dist | head || echo 'NOT FOUND (bug not reproduced)'",
+    "deploy": "wrangler deploy"
+  },
+  "dependencies": {
+    "@cloudflare/think": "0.8.0",
+    "ai": "6.0.185",
+    "zod": "4.4.3"
+  },
+  "devDependencies": {
+    "@cloudflare/vite-plugin": "1.39.0",
+    "vite": "7.3.3",
+    "wrangler": "4.95.0"
+  }
+}
